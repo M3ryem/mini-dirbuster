@@ -1,0 +1,4 @@
+--- MINI DIRBUSTER TARAMA RAPORU ---
+Hedef: https://httpbin.org
+
+[+] Bulundu (200 OK): https://httpbin.org/html
